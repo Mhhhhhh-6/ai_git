@@ -1,0 +1,22 @@
+# Keil uVision temporary files
+*.uvgui.*
+*.uvopt
+*.bak
+*.dep
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.lnp
+*.axf
+*.htm
+*.uvguix.*
+
+# Build output directories
+Objects/
+Listings/
+
+# OS generated files
+.DS_Store
+Thumbs.db
